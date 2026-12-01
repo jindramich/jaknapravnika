@@ -33,20 +33,20 @@
     banner.innerHTML = `
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;">
         <div style="flex:1;min-width:180px;">
-          <p style="margin:0 0 0.25rem;font-size:0.85rem;font-weight:700;color:#c9ea8e;font-family:'Plus Jakarta Sans',sans-serif;">
+          <p style="margin:0 0 0.25rem;font-size:0.85rem;font-weight:700;color:#c9ea8e;font-family:'Schibsted Grotesk',sans-serif;">
             Cookies a soukromí
           </p>
-          <p style="margin:0;font-size:0.78rem;color:#b0a882;line-height:1.5;font-family:'Inter',sans-serif;">
+          <p style="margin:0;font-size:0.78rem;color:#b0a882;line-height:1.5;font-family:'Schibsted Grotesk',sans-serif;">
             Používáme Google Analytics ke sledování návštěvnosti.
           </p>
         </div>
         <div style="display:flex;flex-direction:column;align-items:center;gap:0.4rem;flex-shrink:0;">
           <button id="consent-accept"
-            style="padding:0.55rem 1.5rem;border-radius:9999px;border:none;background:#1f4209;color:#c9ea8e;font-size:0.85rem;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;white-space:nowrap;">
+            style="padding:0.55rem 1.5rem;border-radius:9999px;border:none;background:#1f4209;color:#c9ea8e;font-size:0.85rem;font-weight:700;cursor:pointer;font-family:'Schibsted Grotesk',sans-serif;white-space:nowrap;">
             Přijmout
           </button>
           <button id="consent-deny"
-            style="background:none;border:none;color:#6b8c4a;font-size:0.68rem;cursor:pointer;font-family:'Inter',sans-serif;text-decoration:underline;padding:0;">
+            style="background:none;border:none;color:#6b8c4a;font-size:0.68rem;cursor:pointer;font-family:'Schibsted Grotesk',sans-serif;text-decoration:underline;padding:0;">
             odmítnout
           </button>
         </div>

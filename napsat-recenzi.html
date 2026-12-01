@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">
-tailwind.config = { darkMode:"class", theme:{ extend:{ colors:{ "secondary":"#964824","on-primary":"#ffffff","on-surface":"#191c18","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","outline":"#72796e","primary":"#154212","secondary-fixed":"#ffdbcd","surface-container-high":"#e7e9e1","on-secondary-fixed":"#360f00","surface-container":"#edefe7","surface-container-highest":"#e2e3dc","on-background":"#191c18","background":"#f9faf2","outline-variant":"#c2c9bb","surface-variant":"#e2e3dc","on-surface-variant":"#42493e","tertiary":"#003d57","primary-fixed":"#bcf0ae","tertiary-fixed":"#c6e7ff","on-error":"#ffffff","on-tertiary":"#ffffff","on-primary-fixed":"#002201","primary-container":"#2d5a27","surface-container-low":"#f3f4ed" }, fontFamily:{"headline":["Plus Jakarta Sans"],"body":["Inter"] }, borderRadius:{"DEFAULT":"1rem","lg":"2rem","full":"9999px"} } } }
+tailwind.config = { darkMode:"class", theme:{ extend:{ colors:{ "secondary":"#964824","on-primary":"#ffffff","on-surface":"#191c18","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","outline":"#72796e","primary":"#154212","secondary-fixed":"#ffdbcd","surface-container-high":"#e7e9e1","on-secondary-fixed":"#360f00","surface-container":"#edefe7","surface-container-highest":"#e2e3dc","on-background":"#191c18","background":"#f9faf2","outline-variant":"#c2c9bb","surface-variant":"#e2e3dc","on-surface-variant":"#42493e","tertiary":"#003d57","primary-fixed":"#bcf0ae","tertiary-fixed":"#c6e7ff","on-error":"#ffffff","on-tertiary":"#ffffff","on-primary-fixed":"#002201","primary-container":"#2d5a27","surface-container-low":"#f3f4ed" }, fontFamily:{"headline":["Fraunces"],"body":["Schibsted Grotesk"] }, borderRadius:{"DEFAULT":"1rem","lg":"2rem","full":"9999px"} } } }
 </script>
 <style>
 .material-symbols-outlined { font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
-body { font-family:'Inter',sans-serif; background-color:#f9faf2; color:#191c18; }
-h1,h2,h3,h4 { font-family:'Plus Jakarta Sans',sans-serif; }
+body { font-family:'Schibsted Grotesk',sans-serif; background-color:#f9faf2; color:#191c18; }
+h1,h2,.brand { font-family:'Fraunces',Georgia,serif; font-variation-settings:'SOFT' 50; } h3,h4 { font-family:'Schibsted Grotesk',sans-serif; }
 .editorial-shadow { box-shadow: 0 4px 20px rgba(21, 66, 18, 0.08); }
 .star-rating { display: flex; gap: 0.5rem; }
 .star-rating .star { cursor: pointer; font-size: 2rem; color: #c2c9bb; transition: color 0.2s; }
@@ -30,14 +30,14 @@ h1,h2,h3,h4 { font-family:'Plus Jakarta Sans',sans-serif; }
 
 <!-- Navigation -->
 <nav class="fixed top-0 w-full z-50 bg-[#f9faf2]/80 backdrop-blur-xl">
-  <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
-    <a href="index.html" class="text-xl font-bold text-[#154212] tracking-tighter font-['Plus_Jakarta_Sans']">JakNaPravnika.cz</a>
+  <div class="flex justify-between items-center gap-3 px-4 sm:px-8 py-4 max-w-7xl mx-auto">
+    <a href="index.html" class="text-lg sm:text-xl font-bold text-[#154212] tracking-tight font-['Fraunces']">JakNaPravnika.cz</a>
     <div class="hidden md:flex items-center gap-8">
-      <a href="index.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Domů</a>
-      <a href="advokati.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Advokáti</a>
-      <a href="registrace.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Pro advokáty</a>
+      <a href="index.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Domů</a>
+      <a href="advokati.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Advokáti</a>
+      <a href="registrace.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Pro advokáty</a>
     </div>
-    <a href="quiz.html" class="bg-gradient-to-br from-[#154212] to-[#2d5a27] text-white px-6 py-2.5 rounded-full text-sm font-bold">Zdarma doporučení</a>
+    <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
   </div>
 </nav>
 
@@ -206,7 +206,7 @@ h1,h2,h3,h4 { font-family:'Plus Jakarta Sans',sans-serif; }
         </div>
 
         <!-- Submit Button -->
-        <button type="submit" class="w-full bg-gradient-to-br from-[#154212] to-[#2d5a27] text-white font-bold py-3.5 rounded-lg hover:shadow-lg transition-all">Odeslat recenzi</button>
+        <button type="submit" class="w-full bg-[#1f4209] hover:bg-[#263b07] text-white font-bold py-3.5 rounded-lg hover:shadow-lg transition-all">Odeslat recenzi</button>
 
         <!-- Note -->
         <p class="text-xs text-[#191c18]/60 text-center">Vaše recenze bude zveřejněna po ověření do 24 hodin. Nepoužívejte urážlivý jazyk.</p>
@@ -237,9 +237,9 @@ h1,h2,h3,h4 { font-family:'Plus Jakarta Sans',sans-serif; }
 <!-- Footer -->
 <footer class="bg-[#edefe7] w-full pt-16 pb-8 mt-20">
   <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
-    <div class="col-span-2"><div class="text-lg font-bold text-[#154212] mb-4">JakNaPravnika.cz</div><p class="text-sm text-[#191c18]/60 max-w-xs">Nejmodernější platforma pro výběr právního zastoupení v České republice.</p></div>
+    <div class="col-span-2"><div class="text-lg font-bold text-[#154212] mb-4">JakNaPravnika.cz</div><p class="text-sm text-[#191c18]/60 max-w-xs">Adresář advokátních kanceláří v Česku. Lidem, kteří řeší právní problém, pomáháme zdarma najít toho pravého advokáta.</p></div>
     <div><h4 class="font-bold text-[#154212] mb-4">Služby</h4><ul class="space-y-2 text-sm text-[#191c18]/60"><li><a href="advokati.html">Advokáti</a></li><li><a href="quiz.html">Kvíz</a></li></ul></div>
-    <div><h4 class="font-bold text-[#154212] mb-4">Právní</h4><ul class="space-y-2 text-sm text-[#191c18]/60"><li><a href="#">Podmínky užití</a></li><li><a href="#">Ochrana údajů</a></li></ul></div>
+    <div><h4 class="font-bold text-[#154212] mb-4">Právní</h4><ul class="space-y-2 text-sm text-[#191c18]/60"><li><a href="zasady-zpracovani-osobnich-udaju.html">Ochrana údajů</a></li><li><a href="o-nas.html">O nás</a></li></ul></div>
   </div>
   <div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-[#c2c9bb]/30">
     <p class="text-sm text-[#191c18]/60">© 2026 JakNaPravnika.cz. Všechna práva vyhrazena.</p>

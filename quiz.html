@@ -29,7 +29,7 @@
   <meta property="og:locale" content="cs_CZ">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
   <!-- Dark mode script runs before paint to avoid flash -->
   <script src="js/dark-mode.js"></script>
@@ -39,7 +39,7 @@
   <script id="tailwind-config">
     tailwind.config = {
       darkMode: "class",
-      theme: { extend: { colors: { "inverse-primary": "#b8dc7e", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#b8dc7e", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#2e4d0a", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Plus Jakarta Sans"], "body": ["Inter"], "label": ["Inter"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
+      theme: { extend: { colors: { "inverse-primary": "#b8dc7e", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#b8dc7e", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#2e4d0a", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Fraunces"], "body": ["Schibsted Grotesk"], "label": ["Schibsted Grotesk"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
     }
   </script>
   <style>
@@ -52,7 +52,7 @@
     .radio-option:hover { border-color: rgba(21,66,18,0.35); }
     .radio-option input[type="radio"] { width: 20px; height: 20px; accent-color: #1f4209; flex-shrink: 0; cursor: pointer; }
     .radio-option.selected { border-color: #1f4209; background: rgba(188,240,174,0.15); }
-    select, input[type="text"], input[type="number"] { background: #ffffff; border: 2px solid #bdb08e; border-radius: 0.75rem; padding: 12px 16px; width: 100%; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: #1a1810; outline: none; transition: border-color 0.15s; }
+    select, input[type="text"], input[type="number"] { background: #ffffff; border: 2px solid #bdb08e; border-radius: 0.75rem; padding: 12px 16px; width: 100%; font-family: 'Schibsted Grotesk', sans-serif; font-size: 0.95rem; color: #1a1810; outline: none; transition: border-color 0.15s; }
     select:focus, input:focus { border-color: #1f4209; box-shadow: 0 0 0 3px rgba(21,66,18,0.1); }
     .step-subtitle { font-size: 0.95rem; color: rgba(25,28,24,0.55); margin-bottom: 2rem; margin-top: -0.5rem; }
 
@@ -71,23 +71,23 @@
     html.dark .dark-toggle-btn           { color:#c9ea8e !important; }
   </style>
 </head>
-<body class="bg-[#faf6ed] font-['Inter']">
+<body class="bg-[#faf6ed] font-['Schibsted_Grotesk']">
 
   <!-- Navigation -->
   <nav class="fixed top-0 w-full z-50 bg-[#faf6ed]/80 backdrop-blur-xl">
-    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
-      <a href="index.html" class="text-xl font-bold text-[#1f4209] tracking-tighter font-['Plus_Jakarta_Sans']">JakNaPravnika.cz</a>
+    <div class="flex justify-between items-center gap-3 px-4 sm:px-8 py-4 max-w-7xl mx-auto">
+      <a href="index.html" class="text-lg sm:text-xl font-bold text-[#1f4209] tracking-tight font-['Fraunces']">JakNaPravnika.cz</a>
       <div class="hidden md:flex items-center gap-8">
-        <a href="index.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Domů</a>
-        <a href="advokati.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Advokáti</a>
-        <a href="registrace.html" class="text-sm font-semibold font-['Plus_Jakarta_Sans'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Pro advokáty</a>
+        <a href="index.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Domů</a>
+        <a href="advokati.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Advokáti</a>
+        <a href="registrace.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Pro advokáty</a>
       </div>
       <div class="flex items-center gap-3">
         <button onclick="toggleDarkMode()" title="Přepnout tmavý režim"
           class="dark-toggle-btn w-10 h-10 rounded-full flex items-center justify-center text-[#1f4209] hover:bg-[#f2e8d5] transition-all">
           <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.3rem">dark_mode</span>
         </button>
-        <a href="quiz.html" class="bg-gradient-to-br from-[#1f4209] to-[#3b580f] text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-lg active:scale-95 transition-all">Zdarma doporučení</a>
+        <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-lg active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
       </div>
     </div>
   </nav>
@@ -99,7 +99,7 @@
       <!-- Progress Bar -->
       <div class="mb-10">
         <div class="flex justify-between items-center mb-3">
-          <h1 class="text-xl sm:text-2xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Najdeme vám ideálního právníka</h1>
+          <h1 class="text-xl sm:text-2xl font-bold font-['Fraunces'] text-[#1a1810]">Najdeme vám ideálního právníka</h1>
           <span id="progressText" class="text-sm font-semibold text-[#1f4209] whitespace-nowrap ml-4">Krok 1 z 8</span>
         </div>
         <div class="w-full bg-[#e9e0c8] rounded-full h-2">
@@ -109,21 +109,21 @@
 
       <!-- ── STEP 1: Individual or Company ────────────────────── -->
       <div id="step1" class="step-container">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Kdo jste?</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Kdo jste?</h2>
         <p class="step-subtitle">Pomůže nám to lépe přizpůsobit doporučení.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="card-option p-8" data-field="user_type" data-value="fyzicka">
             <div class="text-[#1f4209] mb-4">
               <span class="material-symbols-outlined" style="font-size: 2.5rem; font-weight: 600;">person</span>
             </div>
-            <h3 class="text-xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Fyzická osoba</h3>
+            <h3 class="text-xl font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-2">Fyzická osoba</h3>
             <p class="text-sm text-[#1a1810]/60">Řeším osobní nebo rodinnou právní záležitost</p>
           </div>
           <div class="card-option p-8" data-field="user_type" data-value="firma">
             <div class="text-[#1f4209] mb-4">
               <span class="material-symbols-outlined" style="font-size: 2.5rem; font-weight: 600;">business</span>
             </div>
-            <h3 class="text-xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Firma / podnikatel</h3>
+            <h3 class="text-xl font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-2">Firma / podnikatel</h3>
             <p class="text-sm text-[#1a1810]/60">Potřebuji právní podporu pro podnikání</p>
           </div>
         </div>
@@ -131,14 +131,14 @@
 
       <!-- ── STEP 2: Legal Area ────────────────────────────────── -->
       <div id="step2" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">O jakou oblast práva se jedná?</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">O jakou oblast práva se jedná?</h2>
         <p class="step-subtitle">Vyberte tu, která nejlépe odpovídá vašemu problému.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="card-option p-5" data-field="oblast" data-value="rodinne">
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">family_history</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Rodinné právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Rodinné právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Rozvody, péče o děti, výživné</p>
               </div>
             </div>
@@ -147,7 +147,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">business_center</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Obchodní právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Obchodní právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Zakládání firem, smlouvy, akvizice</p>
               </div>
             </div>
@@ -156,7 +156,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">apartment</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Právo nemovitostí</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Právo nemovitostí</h3>
                 <p class="text-sm text-[#1a1810]/55">Koupě, prodej, nájmy, katastr</p>
               </div>
             </div>
@@ -165,7 +165,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">work</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Pracovní právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Pracovní právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Výpovědi, pracovní smlouvy, náhrady</p>
               </div>
             </div>
@@ -174,7 +174,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">gavel</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Trestní právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Trestní právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Obhajoba, zastupování poškozených</p>
               </div>
             </div>
@@ -183,7 +183,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">account_balance_wallet</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Daně a finance</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Daně a finance</h3>
                 <p class="text-sm text-[#1a1810]/55">Daňová optimalizace, spory s FÚ</p>
               </div>
             </div>
@@ -192,7 +192,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">computer</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">IT a technologie</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">IT a technologie</h3>
                 <p class="text-sm text-[#1a1810]/55">Smlouvy, GDPR, e-commerce</p>
               </div>
             </div>
@@ -201,7 +201,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">flight</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Imigrace</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Imigrace</h3>
                 <p class="text-sm text-[#1a1810]/55">Víza, povolení k pobytu, práce</p>
               </div>
             </div>
@@ -210,7 +210,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">receipt_long</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Spotřebitelské právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Spotřebitelské právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Úvěry, reklamace, ČOI</p>
               </div>
             </div>
@@ -219,7 +219,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">healing</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Náhrada újmy</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Náhrada újmy</h3>
                 <p class="text-sm text-[#1a1810]/55">Nehody, úrazy, škoda na zdraví</p>
               </div>
             </div>
@@ -228,7 +228,7 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">balance</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Občanské právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Občanské právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Spory, sousedé, zastupování u soudu</p>
               </div>
             </div>
@@ -237,8 +237,26 @@
             <div class="flex items-start gap-4">
               <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">account_balance</span>
               <div>
-                <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810]">Správní právo</h3>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Správní právo</h3>
                 <p class="text-sm text-[#1a1810]/55">Úřady, pokuty, stavební povolení</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-option p-5" data-field="oblast" data-value="insolvence">
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">currency_exchange</span>
+              <div>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Insolvenční právo</h3>
+                <p class="text-sm text-[#1a1810]/55">Úpadek, oddlužení, věřitelé</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-option p-5" data-field="oblast" data-value="dedicke">
+            <div class="flex items-start gap-4">
+              <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.8rem">family_star</span>
+              <div>
+                <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810]">Dědické právo</h3>
+                <p class="text-sm text-[#1a1810]/55">Závěti, dědická řízení, pozůstalost</p>
               </div>
             </div>
           </div>
@@ -247,7 +265,7 @@
 
       <!-- ── STEP 3a: Individual — age + occupation + income ──── -->
       <div id="step3_individual" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Něco o vás</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Něco o vás</h2>
         <p class="step-subtitle">Pomůže nám vybrat právníka s relevantní praxí a ve správném cenovém rozmezí.</p>
         <div class="flex flex-col lg:flex-row gap-8">
           <!-- Form fields -->
@@ -302,9 +320,9 @@
             <div class="rounded-2xl p-6 h-full" style="background:#fff3ed">
               <!-- Icon -->
               <div class="w-10 h-10 rounded-full flex items-center justify-center mb-4" style="background:#964824">
-                <span class="text-white font-bold text-lg font-['Plus_Jakarta_Sans']">?</span>
+                <span class="text-white font-bold text-lg font-['Schibsted_Grotesk']">?</span>
               </div>
-              <h4 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] text-base mb-3">Proč se ptáme?</h4>
+              <h4 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] text-base mb-3">Proč se ptáme?</h4>
               <p class="text-sm leading-relaxed" style="color:#5c3520">
                 Věk a příjem nám pomáhají lépe pochopit vaši životní situaci. Některé právní úkony (např. darovací smlouvy nebo dědictví) mají specifické daňové dopady v závislosti na vašem příjmovém profilu.
               </p>
@@ -321,26 +339,26 @@
 
       <!-- ── STEP 3b: Company info ──────────────────────────────── -->
       <div id="step3_company" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">O vaší firmě</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">O vaší firmě</h2>
         <p class="step-subtitle">Pomůže nám doporučit právníka se správnou specializací.</p>
         <div class="space-y-8">
           <div>
             <label class="block text-sm font-semibold text-[#1a1810] mb-3">Počet zaměstnanců</label>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
               <div class="card-option p-5 text-center" data-field="company_size" data-value="1-5">
-                <div class="text-2xl font-bold font-['Plus_Jakarta_Sans'] text-[#1f4209] mb-1">1–5</div>
+                <div class="text-2xl font-bold font-['Schibsted_Grotesk'] text-[#1f4209] mb-1">1–5</div>
                 <div class="text-xs text-[#1a1810]/60">Mikrofirma</div>
               </div>
               <div class="card-option p-5 text-center" data-field="company_size" data-value="6-25">
-                <div class="text-2xl font-bold font-['Plus_Jakarta_Sans'] text-[#1f4209] mb-1">6–25</div>
+                <div class="text-2xl font-bold font-['Schibsted_Grotesk'] text-[#1f4209] mb-1">6–25</div>
                 <div class="text-xs text-[#1a1810]/60">Malá firma</div>
               </div>
               <div class="card-option p-5 text-center" data-field="company_size" data-value="26-100">
-                <div class="text-2xl font-bold font-['Plus_Jakarta_Sans'] text-[#1f4209] mb-1">26–100</div>
+                <div class="text-2xl font-bold font-['Schibsted_Grotesk'] text-[#1f4209] mb-1">26–100</div>
                 <div class="text-xs text-[#1a1810]/60">Střední firma</div>
               </div>
               <div class="card-option p-5 text-center" data-field="company_size" data-value="100+">
-                <div class="text-2xl font-bold font-['Plus_Jakarta_Sans'] text-[#1f4209] mb-1">100+</div>
+                <div class="text-2xl font-bold font-['Schibsted_Grotesk'] text-[#1f4209] mb-1">100+</div>
                 <div class="text-xs text-[#1a1810]/60">Velká firma</div>
               </div>
             </div>
@@ -367,7 +385,7 @@
 
       <!-- ── STEP 4b: Company annual revenue ───────────────────── -->
       <div id="step4_company" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Roční obrat vaší firmy</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Roční obrat vaší firmy</h2>
         <p class="step-subtitle">Pomůže nám doporučit kancelář odpovídající vašemu rozsahu.</p>
         <div class="space-y-3">
           <label class="radio-option">
@@ -399,27 +417,27 @@
 
       <!-- ── STEP 5: Current attorney status ───────────────────── -->
       <div id="step5" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Pracujete již s advokátem?</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Pracujete již s advokátem?</h2>
         <p class="step-subtitle">Pomůže nám pochopit, co potřebujete.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="card-option p-6" data-field="attorney_status" data-value="no">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">person_search</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Ne, hledám poprvé</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Ne, hledám poprvé</h3>
             <p class="text-sm text-[#1a1810]/55">Nemám dosud zastoupení</p>
           </div>
           <div class="card-option p-6" data-field="attorney_status" data-value="yes_change">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">autorenew</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Ano, ale chci ho změnit</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Ano, ale chci ho změnit</h3>
             <p class="text-sm text-[#1a1810]/55">Nespokojenost nebo jiné důvody</p>
           </div>
           <div class="card-option p-6" data-field="attorney_status" data-value="yes_newcase">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">add_circle</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Ano, ale mám nový případ</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Ano, ale mám nový případ</h3>
             <p class="text-sm text-[#1a1810]/55">Stávající advokát se nespecializuje na tuto oblast</p>
           </div>
           <div class="card-option p-6" data-field="attorney_status" data-value="yes_secondopinion">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">rate_review</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Hledám druhý názor</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Hledám druhý názor</h3>
             <p class="text-sm text-[#1a1810]/55">Chci ověřit radu svého advokáta</p>
           </div>
         </div>
@@ -427,7 +445,7 @@
 
       <!-- ── STEP 6: Concrete problem (dynamic) ────────────────── -->
       <div id="step6" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Jaký konkrétní problém řešíte?</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Jaký konkrétní problém řešíte?</h2>
         <p class="step-subtitle">Upřesnění nám pomůže najít skutečného specialistu.</p>
         <div id="problem-cards" class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <!-- Populated dynamically by JS -->
@@ -436,27 +454,27 @@
 
       <!-- ── STEP 7: Urgency ────────────────────────────────────── -->
       <div id="step7" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Jak rychle potřebujete pomoc?</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Jak rychle potřebujete pomoc?</h2>
         <p class="step-subtitle">Pomůže nám to upřednostnit advokáty dostupné v daném čase.</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="card-option p-6" data-field="urgency" data-value="ihned">
             <span class="material-symbols-outlined text-[#ba1a1a] mb-3 block" style="font-size:2rem">emergency</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Ihned / urgentně</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Ihned / urgentně</h3>
             <p class="text-sm text-[#1a1810]/55">Případ nesnese odkladu</p>
           </div>
           <div class="card-option p-6" data-field="urgency" data-value="do-tydne">
             <span class="material-symbols-outlined text-[#964824] mb-3 block" style="font-size:2rem">schedule</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Do týdne</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Do týdne</h3>
             <p class="text-sm text-[#1a1810]/55">Brzy, ale ne nutně dnes</p>
           </div>
           <div class="card-option p-6" data-field="urgency" data-value="do-mesice">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">calendar_month</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Do měsíce</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Do měsíce</h3>
             <p class="text-sm text-[#1a1810]/55">Mám trochu času na výběr</p>
           </div>
           <div class="card-option p-6" data-field="urgency" data-value="flexibilne">
             <span class="material-symbols-outlined text-[#1f4209] mb-3 block" style="font-size:2rem">wb_sunny</span>
-            <h3 class="font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-1">Flexibilně / konzultace</h3>
+            <h3 class="font-bold font-['Schibsted_Grotesk'] text-[#1a1810] mb-1">Flexibilně / konzultace</h3>
             <p class="text-sm text-[#1a1810]/55">Spíše se chci poradit nebo připravit</p>
           </div>
         </div>
@@ -464,12 +482,26 @@
 
       <!-- ── STEP 8: Location + Budget ─────────────────────────── -->
       <div id="step8" class="step-container hidden">
-        <h2 class="text-3xl font-bold font-['Plus_Jakarta_Sans'] text-[#1a1810] mb-2">Finální detaily</h2>
+        <h2 class="text-3xl font-bold font-['Fraunces'] text-[#1a1810] mb-2">Finální detaily</h2>
         <p class="step-subtitle">Poslední dva kroky a jdeme hledat!</p>
         <div class="space-y-8">
           <div>
             <label for="location" class="block text-sm font-semibold text-[#1a1810] mb-2">Kde se nacházíte?</label>
-            <input type="text" id="location" placeholder="Město, okres nebo kraj (např. Praha 2)">
+            <select id="location">
+              <option value="">Vyberte město</option>
+              <option value="Praha">Praha</option>
+              <option value="Brno">Brno</option>
+              <option value="Plzeň">Plzeň</option>
+              <option value="Olomouc">Olomouc</option>
+              <option value="České Budějovice">České Budějovice</option>
+              <option value="Hradec Králové">Hradec Králové</option>
+              <option value="Pardubice">Pardubice</option>
+              <option value="Ústí nad Labem">Ústí nad Labem</option>
+              <option value="Liberec">Liberec</option>
+              <option value="Zlín">Zlín</option>
+              <option value="Jihlava">Jihlava</option>
+              <option value="Karlovy Vary">Karlovy Vary</option>
+            </select>
           </div>
           <div>
             <label class="block text-sm font-semibold text-[#1a1810] mb-3">Rozpočet na právní služby</label>
@@ -501,11 +533,11 @@
 
       <!-- Navigation Buttons -->
       <div class="flex justify-between items-center mt-12 gap-4">
-        <button id="backBtn" class="hidden px-6 py-3 rounded-full font-bold font-['Plus_Jakarta_Sans'] text-[#1f4209] border-2 border-[#1f4209] hover:bg-[#f2e8d5] transition-all">
+        <button id="backBtn" class="hidden px-6 py-3 rounded-full font-bold font-['Schibsted_Grotesk'] text-[#1f4209] border-2 border-[#1f4209] hover:bg-[#f2e8d5] transition-all">
           ← Zpět
         </button>
         <div class="flex-1"></div>
-        <button id="nextBtn" class="px-8 py-3 bg-gradient-to-br from-[#1f4209] to-[#3b580f] text-white rounded-full font-bold font-['Plus_Jakarta_Sans'] shadow-lg hover:shadow-xl active:scale-95 transition-all">
+        <button id="nextBtn" class="px-8 py-3 bg-[#1f4209] hover:bg-[#263b07] text-white rounded-full font-bold font-['Schibsted_Grotesk'] shadow-lg hover:shadow-xl active:scale-95 transition-all">
           Pokračovat
         </button>
       </div>
@@ -518,10 +550,10 @@
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
       <div class="col-span-2">
         <div class="text-lg font-bold text-[#1f4209] mb-4">JakNaPravnika.cz</div>
-        <p class="text-sm text-[#1a1810]/60 max-w-xs">Nejmodernější platforma pro výběr právního zastoupení v České republice.</p>
+        <p class="text-sm text-[#1a1810]/60 max-w-xs">Adresář advokátních kanceláří v Česku. Lidem, kteří řeší právní problém, pomáháme zdarma najít toho pravého advokáta.</p>
       </div>
       <div><h4 class="font-bold text-[#1f4209] mb-4">Služby</h4><ul class="space-y-2 text-sm text-[#1a1810]/60"><li><a href="advokati.html" class="hover:text-[#1f4209]">Advokáti</a></li><li><a href="quiz.html" class="hover:text-[#1f4209]">Doporučení zdarma</a></li></ul></div>
-      <div><h4 class="font-bold text-[#1f4209] mb-4">Společnost</h4><ul class="space-y-2 text-sm text-[#1a1810]/60"><li><a href="#" class="hover:text-[#1f4209]">O nás</a></li><li><a href="registrace.html" class="hover:text-[#1f4209]">Pro advokáty</a></li></ul></div>
+      <div><h4 class="font-bold text-[#1f4209] mb-4">Společnost</h4><ul class="space-y-2 text-sm text-[#1a1810]/60"><li><a href="o-nas.html" class="hover:text-[#1f4209]">O nás</a></li><li><a href="registrace.html" class="hover:text-[#1f4209]">Pro advokáty</a></li></ul></div>
     </div>
     <div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-[#bdb08e]/30">
       <p class="text-xs text-[#1a1810]/40">UPOZORNĚNÍ: Tato platforma slouží jako informační a propojovací kanál. Neposkytuje právní poradenství.</p>
@@ -582,7 +614,9 @@
       spotrebitelske:   [['Spotřebitelský úvěr','consumer_credit'],['Reklamace / vada zboží','complaint'],['Nekalé obchodní praktiky','unfair'],  ['Finanční arbitr','fin_arbitr'],     ['Spor s pojišťovnou','insurance_dispute'],        ['ČOI / dozorový orgán','coi'],       ['Jiné','other']],
       nahrada_ujmy:     [['Dopravní nehoda','car_accident'],       ['Pracovní úraz','work_injury'],       ['Újma na zdraví','personal_injury'],   ['Škoda na majetku','property_damage'],['Újma způsobená státem','state_liability'],       ['Jiné','other']],
       obcanske:         [['Spor se sousedem','neighbor_dispute'],  ['Dluh / pohledávka','debt'],           ['Zastupování před soudem','court_rep'], ['Neoprávněný zásah','trespass'],     ['Dědické řízení','inheritance'],                  ['Smlouva / smluvní spor','contract'], ['Jiné','other']],
-      spravni:          [['Stavební povolení','building_permit'],  ['Pokuta / přestupek','fine'],          ['Odvolání proti rozhodnutí úřadu','appeal'], ['Vyvlastnění','expropriation'], ['Živnostenské oprávnění','trade_license'],         ['Jiné','other']]
+      spravni:          [['Stavební povolení','building_permit'],  ['Pokuta / přestupek','fine'],          ['Odvolání proti rozhodnutí úřadu','appeal'], ['Vyvlastnění','expropriation'], ['Živnostenské oprávnění','trade_license'],         ['Jiné','other']],
+      insolvence:       [['Osobní bankrot / oddlužení','personal_bankruptcy'], ['Insolvenční řízení firmy','company_insolvency'], ['Přihláška pohledávky věřitele','creditor_claim'], ['Reorganizace firmy','reorganization'], ['Vymáhání pohledávek v insolvenci','insolvency_debt'], ['Jiné','other']],
+      dedicke:          [['Sepsání závěti','will_writing'],       ['Dědické řízení','probate'],           ['Dědická dohoda','inheritance_agreement'], ['Vydědění / námitka nepravosti','disinheritance'], ['Darování majetku','gift_transfer'],             ['Správa pozůstalosti','estate_management'], ['Jiné','other']]
     };
 
     function populateProblemCards() {
@@ -591,12 +625,15 @@
       document.getElementById('problem-cards').innerHTML = problems.map(([label, val]) => `
         <div class="card-option p-5 flex items-center gap-3${answers.problem === val ? ' selected' : ''}" data-field="problem" data-value="${val}">
           <span class="material-symbols-outlined text-[#1f4209] flex-shrink-0" style="font-size:1.4rem">check_circle</span>
-          <span class="font-semibold font-['Plus_Jakarta_Sans'] text-[#1a1810]">${label}</span>
+          <span class="font-semibold font-['Schibsted_Grotesk'] text-[#1a1810]">${label}</span>
         </div>
       `).join('');
       // Re-attach handlers for dynamically created cards
       attachCardHandlers(document.getElementById('problem-cards'));
     }
+
+    // Steps where a single card-click should auto-advance
+    const autoAdvanceCardSteps = ['step1', 'step2', 'step5', 'step6', 'step7'];
 
     // ── Card click handling ─────────────────────────────────────
     function attachCardHandlers(container) {
@@ -609,6 +646,11 @@
           parent.querySelectorAll(`.card-option[data-field="${field}"]`).forEach(c => c.classList.remove('selected'));
           this.classList.add('selected');
           answers[field] = value;
+
+          // Auto-advance after short delay on single-select steps
+          if (autoAdvanceCardSteps.includes(currentStepId)) {
+            setTimeout(() => { nextBtn.click(); }, 350);
+          }
         });
       });
     }
@@ -617,6 +659,9 @@
     document.querySelectorAll('.step-container').forEach(container => {
       attachCardHandlers(container);
     });
+
+    // Steps where a radio selection should auto-advance
+    const autoAdvanceRadioSteps = { 'revenue': 'step4_company' };
 
     // Radio button styling sync
     document.querySelectorAll('.radio-option input[type="radio"]').forEach(radio => {
@@ -628,6 +673,11 @@
         if (name === 'income')  answers.income  = this.value;
         if (name === 'revenue') answers.revenue = this.value;
         if (name === 'budget')  answers.budget  = this.value;
+
+        // Auto-advance on single-radio steps
+        if (autoAdvanceRadioSteps[name] && currentStepId === autoAdvanceRadioSteps[name]) {
+          setTimeout(() => { nextBtn.click(); }, 350);
+        }
       });
     });
 
@@ -696,7 +746,7 @@
           break;
         case 'step8': {
           const loc = document.getElementById('location').value.trim();
-          if (!loc) { showError('Prosím zadejte vaši lokalitu.'); return false; }
+          if (!loc) { showError('Prosím vyberte vaše město.'); return false; }
           if (!answers.budget) { showError('Prosím vyberte rozpočet.'); return false; }
           answers.lokalita = loc;
           break;

@@ -6,10 +6,15 @@
 // ============================================================
 
 // ── 1. Run IMMEDIATELY to avoid flash of wrong theme ────────
+// Light is always the default. The OS dark preference is
+// deliberately ignored; dark only applies after the visitor
+// explicitly chooses it with the toggle.
+const _THEME_KEY = 'jnp-theme';
+function _readTheme()   { try { return localStorage.getItem(_THEME_KEY); } catch (e) { return null; } }
+function _saveTheme(v)  { try { localStorage.setItem(_THEME_KEY, v); } catch (e) {} }
+
 (function () {
-  const saved       = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  if (saved === 'dark' || (!saved && prefersDark)) {
+  if (_readTheme() === 'dark') {
     document.documentElement.classList.add('dark');
   }
 })();
@@ -109,7 +114,7 @@ function _updateIcon(isDark) {
 // ── 7. Public API ─────────────────────────────────────────────
 function toggleDarkMode() {
   const isDark = document.documentElement.classList.toggle('dark');
-  localStorage.setItem('theme', isDark ? 'dark' : 'light');
+  _saveTheme(isDark ? 'dark' : 'light');
   _updateIcon(isDark);
   if (isDark) { _applyAll(); _startObserver(); }
   else        { _stopObserver(); _removeAll(); }

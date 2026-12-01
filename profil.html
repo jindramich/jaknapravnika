@@ -21,7 +21,7 @@
   <title id="pageTitle">Profil kanceláře | JakNaPravnika.cz</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
@@ -30,20 +30,20 @@
   <script id="tailwind-config">
     tailwind.config = {
       darkMode: "class",
-      theme: { extend: { colors: { "inverse-primary": "#a1d494", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#a1d494", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#23501e", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Plus Jakarta Sans"], "body": ["Inter"], "label": ["Inter"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
+      theme: { extend: { colors: { "inverse-primary": "#a1d494", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#a1d494", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#23501e", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Fraunces"], "body": ["Schibsted Grotesk"], "label": ["Schibsted Grotesk"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
     }
   </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; background: #faf6ed; color: #1a1810; }
-    h1,h2,h3,h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { font-family: 'Schibsted Grotesk', sans-serif; background: #faf6ed; color: #1a1810; }
+    h1,h2,.brand { font-family:'Fraunces',Georgia,serif; font-variation-settings:'SOFT' 50; } h3,h4 { font-family:'Schibsted Grotesk',sans-serif; }
     .material-symbols-outlined { font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
     .info-card { background: #ffffff; border-radius: 1.25rem; padding: 1.75rem; box-shadow: 0 2px 16px rgba(25,28,24,0.05); }
     .section-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #6b6140; margin-bottom: 0.4rem; }
     .area-chip { display: inline-block; padding: 0.375rem 0.875rem; background: #c6e7ff; color: #001e2d; font-size: 0.8rem; font-weight: 600; border-radius: 9999px; }
     .lang-chip { display: inline-block; padding: 0.3rem 0.75rem; background: #ffdbcd; color: #360f00; font-size: 0.78rem; font-weight: 600; border-radius: 9999px; }
     .stat-block { text-align: center; }
-    .stat-value { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.4rem; font-weight: 800; color: #1f4209; line-height: 1.2; }
+    .stat-value { font-family: 'Fraunces', sans-serif; font-size: 1.4rem; font-weight: 800; color: #1f4209; line-height: 1.2; }
     .stat-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #6b6140; margin-top: 0.2rem; }
     .divider { border: none; border-top: 1px solid #dccfac; margin: 1.25rem 0; }
     .row-info { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid #f2e8d5; }
@@ -73,8 +73,8 @@
 
   <!-- Navigation -->
   <nav class="fixed top-0 w-full z-50 bg-[#faf6ed]/80 backdrop-blur-xl border-b border-[#dccfac]/50">
-    <div class="flex justify-between items-center px-6 md:px-8 py-4 max-w-7xl mx-auto">
-      <a href="index.html" class="text-xl font-bold text-[#1f4209] tracking-tighter font-['Plus_Jakarta_Sans']">JakNaPravnika.cz</a>
+    <div class="flex justify-between items-center gap-3 px-4 md:px-8 py-4 max-w-7xl mx-auto">
+      <a href="index.html" class="text-lg sm:text-xl font-bold text-[#1f4209] tracking-tight font-['Fraunces']">JakNaPravnika.cz</a>
       <div class="hidden md:flex items-center gap-8">
         <a href="index.html" class="text-sm font-semibold text-[#1a1810]/70 hover:text-[#1f4209] transition-all px-3 py-1 rounded-full hover:bg-[#f2e8d5]">Domů</a>
         <a href="advokati.html" class="text-sm font-semibold text-[#1a1810]/70 hover:text-[#1f4209] transition-all px-3 py-1 rounded-full hover:bg-[#f2e8d5]">Advokáti</a>
@@ -85,7 +85,7 @@
         <button onclick="toggleDarkMode()" class="w-9 h-9 flex items-center justify-center rounded-full border border-[#dccfac] bg-[#f2e8d5]/60 hover:bg-[#e9e0c8] transition-all" title="Přepnout tmavý režim">
           <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.1rem">dark_mode</span>
         </button>
-        <a href="quiz.html" class="bg-gradient-to-br from-[#1f4209] to-[#3b580f] text-white px-5 py-2.5 rounded-full text-sm font-bold shadow-md active:scale-95 transition-all">Zdarma doporučení</a>
+        <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-md active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
       </div>
     </div>
   </nav>
@@ -105,7 +105,7 @@
         <span class="material-symbols-outlined text-5xl text-[#964824] block mb-4">person_off</span>
         <h1 class="text-2xl font-bold text-[#1a1810] mb-2">Profil nenalezen</h1>
         <p class="text-[#1a1810]/60 mb-6">Profil kanceláře, který hledáte, se nepodařilo najít.</p>
-        <a href="advokati.html" class="inline-block px-6 py-3 bg-gradient-to-br from-[#1f4209] to-[#3b580f] text-white rounded-full font-bold shadow-lg">Zpět na seznam</a>
+        <a href="advokati.html" class="inline-block px-6 py-3 bg-[#1f4209] hover:bg-[#263b07] text-white rounded-full font-bold shadow-lg">Zpět na seznam</a>
       </div>
 
       <!-- Profile content -->
@@ -118,7 +118,7 @@
           <div class="info-card">
             <div class="flex flex-col md:flex-row gap-7 items-start">
               <!-- Avatar (firm initials) -->
-              <div id="firmAvatar" class="w-28 h-28 rounded-2xl flex items-center justify-center flex-shrink-0 text-4xl font-extrabold font-['Plus_Jakarta_Sans']"></div>
+              <div id="firmAvatar" class="w-28 h-28 rounded-2xl flex items-center justify-center flex-shrink-0 text-4xl font-extrabold font-['Schibsted_Grotesk']"></div>
 
               <!-- Main info -->
               <div class="flex-1 min-w-0">
@@ -242,7 +242,7 @@
               <h3 class="text-base font-bold text-[#1a1810] mb-1">Máte zájem o zastoupení?</h3>
               <p class="text-sm text-[#1a1810]/60 mb-4">Zanechte kontakt a my vám předáme poptávku kanceláři.</p>
               <button id="contactBtn"
-                class="w-full py-3 bg-gradient-to-br from-[#1f4209] to-[#3b580f] text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg active:scale-95 transition-all">
+                class="w-full py-3 bg-[#1f4209] hover:bg-[#263b07] text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg active:scale-95 transition-all">
                 Kontaktovat kancelář
               </button>
               <p class="text-xs text-[#1a1810]/40 mt-3 text-center">Vaše poptávka bude manuálně ověřena před předáním.</p>
@@ -284,7 +284,7 @@
             </div>
 
             <!-- Quiz CTA -->
-            <div class="bg-gradient-to-br from-[#1f4209] to-[#3b580f] rounded-2xl p-5 text-white">
+            <div class="bg-[#1f4209] hover:bg-[#263b07] rounded-2xl p-5 text-white">
               <h3 class="font-bold text-base mb-2">Nejste si jisti?</h3>
               <p class="text-xs mb-4 opacity-80">Projděte si náš kvíz a my vám doporučíme tři nejlepší kanceláře pro váš případ.</p>
               <a href="quiz.html" class="block w-full py-2.5 bg-white text-[#1f4209] rounded-xl font-bold text-sm text-center hover:bg-[#f2e8d5] transition-all">
@@ -303,7 +303,7 @@
     <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
       <div class="col-span-2">
         <div class="text-lg font-bold text-[#1f4209] mb-4">JakNaPravnika.cz</div>
-        <p class="text-sm text-[#1a1810]/60 max-w-xs">Nejmodernější platforma pro výběr právního zastoupení v České republice.</p>
+        <p class="text-sm text-[#1a1810]/60 max-w-xs">Adresář advokátních kanceláří v Česku. Lidem, kteří řeší právní problém, pomáháme zdarma najít toho pravého advokáta.</p>
       </div>
       <div><h4 class="font-bold text-[#1f4209] mb-4">Služby</h4><ul class="space-y-2 text-sm text-[#1a1810]/60"><li><a href="advokati.html" class="hover:text-[#1f4209]">Advokáti</a></li><li><a href="quiz.html" class="hover:text-[#1f4209]">Doporučení zdarma</a></li></ul></div>
       <div><h4 class="font-bold text-[#1f4209] mb-4">Společnost</h4><ul class="space-y-2 text-sm text-[#1a1810]/60"><li><a href="o-nas.html" class="hover:text-[#1f4209]">O nás</a></li><li><a href="registrace.html" class="hover:text-[#1f4209]">Pro advokáty</a></li></ul></div>
@@ -370,7 +370,7 @@
       el.style.background = pal.bg;
       el.style.color = pal.text;
       el.classList.remove('bg-white','border','border-[#e9e0c8]');
-      el.innerHTML = '<span style="font-size:2rem;font-weight:900;font-family:\'Plus Jakarta Sans\',sans-serif">' + el.dataset.initials + '</span>';
+      el.innerHTML = '<span style="font-size:2rem;font-weight:900;font-family:\'Fraunces\',sans-serif">' + el.dataset.initials + '</span>';
     }
 
     function renderProfile(l) {
