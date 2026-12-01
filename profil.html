@@ -16,6 +16,7 @@
     gtag('config', 'G-PRTPY18Y2H');
   </script>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title id="pageTitle">Profil kanceláře | JakNaPravnika.cz</title>
@@ -25,11 +26,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="js/dark-mode.js"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
-      darkMode: "class",
       theme: { extend: { colors: { "inverse-primary": "#a1d494", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#a1d494", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#23501e", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Fraunces"], "body": ["Schibsted Grotesk"], "label": ["Schibsted Grotesk"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
     }
   </script>
@@ -53,20 +52,6 @@
     .star-filled { color: #f4a200; }
     .star-empty  { color: #dccfac; }
 
-    /* ── Dark mode overrides for custom CSS classes ── */
-    html.dark body { background: #140f05 !important; color: #ede8d4 !important; }
-    html.dark nav { background: rgba(20,15,5,0.85) !important; border-color: rgba(46,38,16,0.5) !important; }
-    html.dark .info-card { background: #1a1408 !important; box-shadow: 0 2px 16px rgba(0,0,0,0.4) !important; }
-    html.dark .section-label { color: #8a8060 !important; }
-    html.dark .area-chip { background: #012033 !important; color: #c6e7ff !important; }
-    html.dark .lang-chip { background: #2a1a10 !important; color: #ffb597 !important; }
-    html.dark .stat-value { color: #c9ea8e !important; }
-    html.dark .stat-label { color: #8a8060 !important; }
-    html.dark .divider { border-color: #2e2610 !important; }
-    html.dark .row-info { border-bottom-color: #211a0a !important; }
-    html.dark .row-key { color: #8a8060 !important; }
-    html.dark .row-val { color: #ede8d4 !important; }
-    html.dark .star-empty { color: #2e2610 !important; }
   </style>
 </head>
 <body>
@@ -82,9 +67,6 @@
         <a href="jak-najit-pravnika-a-vybrat-advokata.html" class="text-sm font-semibold text-[#1a1810]/70 hover:text-[#1f4209] transition-all px-3 py-1 rounded-full hover:bg-[#f2e8d5]">Blog</a>
       </div>
       <div class="flex items-center gap-3">
-        <button onclick="toggleDarkMode()" class="w-9 h-9 flex items-center justify-center rounded-full border border-[#dccfac] bg-[#f2e8d5]/60 hover:bg-[#e9e0c8] transition-all" title="Přepnout tmavý režim">
-          <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.1rem">dark_mode</span>
-        </button>
         <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-md active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
       </div>
     </div>

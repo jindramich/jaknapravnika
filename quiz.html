@@ -16,6 +16,7 @@
     gtag('config', 'G-PRTPY18Y2H');
   </script>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Najděte správného advokáta za 2 minuty | JakNaPravnika.cz</title>
@@ -31,14 +32,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-  <!-- Dark mode script runs before paint to avoid flash -->
-  <script src="js/dark-mode.js"></script>
   <!-- Supabase CDN -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
-      darkMode: "class",
       theme: { extend: { colors: { "inverse-primary": "#b8dc7e", "secondary": "#964824", "on-primary": "#ffffff", "on-tertiary-fixed-variant": "#0a4c69", "secondary-fixed-dim": "#ffb597", "on-surface": "#1a1810", "on-primary-container": "#9dd090", "error-container": "#ffdad6", "primary-fixed-dim": "#b8dc7e", "surface-container-lowest": "#ffffff", "on-secondary": "#ffffff", "secondary-container": "#fd9a6f", "outline": "#6b6140", "primary": "#1f4209", "secondary-fixed": "#ffdbcd", "surface-container-high": "#e2d9c0", "on-secondary-fixed": "#360f00", "inverse-surface": "#2e312c", "surface-container": "#e9e0c8", "surface-container-highest": "#dccfac", "on-background": "#1a1810", "background": "#faf6ed", "outline-variant": "#bdb08e", "error": "#ba1a1a", "surface-variant": "#dccfac", "on-surface-variant": "#3e3b26", "surface-dim": "#d4c9a4", "tertiary": "#003d57", "on-secondary-fixed-variant": "#77320e", "surface-tint": "#3b6934", "tertiary-container": "#1a5573", "on-primary-fixed-variant": "#2e4d0a", "primary-fixed": "#c9ea8e", "tertiary-fixed": "#c6e7ff", "surface": "#faf6ed", "on-error": "#ffffff", "on-tertiary": "#ffffff", "on-primary-fixed": "#002201", "on-secondary-container": "#76300d", "tertiary-fixed-dim": "#99cdf0", "inverse-on-surface": "#f0f1ea", "on-tertiary-fixed": "#001e2d", "primary-container": "#3b580f", "surface-container-low": "#f2e8d5", "surface-bright": "#faf6ed" }, fontFamily: { "headline": ["Fraunces"], "body": ["Schibsted Grotesk"], "label": ["Schibsted Grotesk"] }, borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"} } }
     }
   </script>
@@ -56,19 +54,6 @@
     select:focus, input:focus { border-color: #1f4209; box-shadow: 0 0 0 3px rgba(21,66,18,0.1); }
     .step-subtitle { font-size: 0.95rem; color: rgba(25,28,24,0.55); margin-bottom: 2rem; margin-top: -0.5rem; }
 
-    /* ── Dark Mode: base + things JS can't reach ── */
-    html.dark body   { background-color:#140f05 !important; color:#ede8d4; }
-    html.dark nav    { background-color:rgba(20,15,5,0.92) !important; }
-    html.dark .card-option               { background:#162914 !important; border-color:rgba(188,240,174,0.1) !important; }
-    html.dark .card-option:hover         { border-color:rgba(188,240,174,0.4) !important; }
-    html.dark .card-option.selected      { background:rgba(188,240,174,0.1) !important; border-color:#c9ea8e !important; }
-    html.dark .radio-option              { background:#162914 !important; border-color:#2a3e28 !important; }
-    html.dark .radio-option.selected     { background:rgba(188,240,174,0.1) !important; border-color:#c9ea8e !important; }
-    html.dark select, html.dark input[type="text"], html.dark input[type="number"] {
-      background:#162914 !important; color:#e2ede0 !important; border-color:#2a3e28 !important;
-    }
-    html.dark .step-subtitle             { color:rgba(226,237,224,0.55) !important; }
-    html.dark .dark-toggle-btn           { color:#c9ea8e !important; }
   </style>
 </head>
 <body class="bg-[#faf6ed] font-['Schibsted_Grotesk']">
@@ -83,10 +68,6 @@
         <a href="registrace.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#1a1810]/70 hover:text-[#1f4209] transition-all">Pro advokáty</a>
       </div>
       <div class="flex items-center gap-3">
-        <button onclick="toggleDarkMode()" title="Přepnout tmavý režim"
-          class="dark-toggle-btn w-10 h-10 rounded-full flex items-center justify-center text-[#1f4209] hover:bg-[#f2e8d5] transition-all">
-          <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.3rem">dark_mode</span>
-        </button>
         <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-lg active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
       </div>
     </div>

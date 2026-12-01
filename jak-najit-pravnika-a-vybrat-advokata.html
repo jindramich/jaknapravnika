@@ -16,6 +16,7 @@
     gtag('config', 'G-PRTPY18Y2H');
   </script>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jak najít právníka a vybrat správného advokáta | Jak na právníka</title>
@@ -31,10 +32,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-  <script src="js/dark-mode.js"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script>
-    tailwind.config = { darkMode: "class", theme: { extend: { colors: {
+    tailwind.config = { theme: { extend: { colors: {
       "primary": "#1f4209", "secondary": "#964824", "background": "#faf6ed",
       "surface": "#faf6ed", "on-surface": "#1a1810", "outline": "#6b6140",
       "surface-container-low": "#f2e8d5", "surface-container": "#e9e0c8",
@@ -52,17 +52,6 @@
     .article-body ul { margin: 0.75rem 0 1.25rem 1.25rem; }
     .article-body ul li { color: #1a1810; line-height: 1.8; margin-bottom: 0.4rem; list-style: disc; }
     .article-body strong { color: #1f4209; }
-    html.dark body { background-color: #140f05 !important; color: #ede8d4; }
-    html.dark nav  { background-color: rgba(20,15,5,0.92) !important; }
-    html.dark .article-body h2,
-    html.dark .article-body h3 { color: #c9ea8e !important; }
-    html.dark .article-body p,
-    html.dark .article-body li { color: #ede8d4 !important; }
-    html.dark .article-body strong { color: #c9ea8e !important; }
-    html.dark .article-card { background: #1a1408 !important; }
-    html.dark .cta-box { background: linear-gradient(135deg, #1e3406, #2e4d0a) !important; }
-    html.dark footer { background-color: #1a1408 !important; }
-    html.dark .dark-toggle-btn { color: #c9ea8e !important; }
   </style>
 </head>
 <body>
@@ -78,10 +67,6 @@
         <a href="jak-najit-pravnika-a-vybrat-advokata.html" class="text-sm font-semibold text-[#1f4209] border-b-2 border-[#1f4209] pb-1">Blog</a>
       </div>
       <div class="flex items-center gap-3">
-        <button onclick="toggleDarkMode()" title="Přepnout tmavý režim"
-          class="dark-toggle-btn w-10 h-10 rounded-full flex items-center justify-center text-[#1f4209] hover:bg-[#f2e8d5] transition-all">
-          <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.3rem">dark_mode</span>
-        </button>
         <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-lg active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
       </div>
     </div>

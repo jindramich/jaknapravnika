@@ -16,15 +16,15 @@
     gtag('config', 'G-PRTPY18Y2H');
   </script>
   <meta charset="utf-8"/>
+<meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Váš výběr advokátů | JakNaPravnika.cz</title>
   <meta name="robots" content="noindex, nofollow">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-  <script src="js/dark-mode.js"></script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
-    tailwind.config = { darkMode:"class", theme:{ extend:{ colors:{ "secondary":"#964824","on-primary":"#ffffff","on-surface":"#191c18","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","secondary-container":"#fd9a6f","outline":"#72796e","primary":"#154212","secondary-fixed":"#ffdbcd","surface-container-high":"#e7e9e1","on-secondary-fixed":"#360f00","surface-container":"#edefe7","surface-container-highest":"#e2e3dc","background":"#f9faf2","outline-variant":"#c2c9bb","error":"#ba1a1a","on-surface-variant":"#42493e","tertiary":"#003d57","primary-fixed":"#bcf0ae","tertiary-fixed":"#c6e7ff","on-tertiary-fixed":"#001e2d","on-primary-fixed":"#002201","primary-container":"#2d5a27","surface-container-low":"#f3f4ed" }, fontFamily:{"headline":["Fraunces"],"body":["Schibsted Grotesk"]}, borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"} } } }
+    tailwind.config = { theme:{ extend:{ colors:{ "secondary":"#964824","on-primary":"#ffffff","on-surface":"#191c18","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","secondary-container":"#fd9a6f","outline":"#72796e","primary":"#154212","secondary-fixed":"#ffdbcd","surface-container-high":"#e7e9e1","on-secondary-fixed":"#360f00","surface-container":"#edefe7","surface-container-highest":"#e2e3dc","background":"#f9faf2","outline-variant":"#c2c9bb","error":"#ba1a1a","on-surface-variant":"#42493e","tertiary":"#003d57","primary-fixed":"#bcf0ae","tertiary-fixed":"#c6e7ff","on-tertiary-fixed":"#001e2d","on-primary-fixed":"#002201","primary-container":"#2d5a27","surface-container-low":"#f3f4ed" }, fontFamily:{"headline":["Fraunces"],"body":["Schibsted Grotesk"]}, borderRadius:{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"} } } }
   </script>
   <style>
     .material-symbols-outlined { font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; }
@@ -34,17 +34,6 @@
     .card-hover { transition: transform 0.2s, box-shadow 0.2s; }
     .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 50px -8px rgba(25,28,24,0.12); }
 
-    /* ── Dark Mode ── */
-    html.dark body { background-color:#140f05 !important; color:#ede8d4; }
-    html.dark nav { background-color:rgba(20,15,5,0.92) !important; }
-    html.dark .editorial-shadow { box-shadow:0 12px 40px -4px rgba(0,0,0,0.5) !important; }
-    html.dark .dark-toggle-btn { color:#c9ea8e !important; }
-    html.dark .lawyer-card { background-color:#1a1f18 !important; border-color:#2a3328 !important; }
-    html.dark .card-footer { background-color:#111610 !important; border-top-color:#2a3328 !important; }
-    html.dark .lang-tag { background-color:#252e22 !important; color:#c9ea8e !important; }
-    html.dark .reason-badge { background-color:#1a2e18 !important; border-color:#2d5a27 !important; color:#9dd090 !important; }
-    html.dark footer { background-color:#0d1209 !important; }
-    html.dark footer p { color:#8a9e85 !important; }
   </style>
 </head>
 <body class="bg-[#f9faf2] text-[#191c18]">
@@ -59,10 +48,6 @@
       <a href="registrace.html" class="text-sm font-semibold font-['Schibsted_Grotesk'] text-[#191c18]/70 hover:text-[#154212] px-3 py-1 rounded-full hover:bg-[#f3f4ed] transition-all">Pro advokáty</a>
     </div>
     <div class="flex items-center gap-3">
-      <button onclick="toggleDarkMode()" title="Přepnout tmavý režim"
-        class="dark-toggle-btn w-10 h-10 rounded-full flex items-center justify-center text-[#154212] hover:bg-[#f3f4ed] transition-all">
-        <span class="material-symbols-outlined dark-toggle-icon" style="font-size:1.3rem">dark_mode</span>
-      </button>
       <a href="quiz.html" class="whitespace-nowrap bg-[#1f4209] hover:bg-[#263b07] text-white px-4 sm:px-6 py-2.5 rounded-full text-sm font-bold shadow-lg active:scale-95 transition-all"><span class="hidden sm:inline">Zdarma doporučení</span><span class="sm:hidden">Doporučení</span></a>
     </div>
   </div>
